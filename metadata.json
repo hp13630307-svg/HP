@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Shamim Precise GNSS",
+  "description": "برنامه تخصصی نقشه‌برداری با قابلیت دریافت اطلاعات دقیق GPS سه فرکانسه و اتصال همزمان با سامانه ملی شمیم (RTK CORS)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
